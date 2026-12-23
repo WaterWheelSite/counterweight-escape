@@ -1,0 +1,2475 @@
+{
+ "schemaVersion": 1,
+ "game": "counterweight-escape",
+ "chunk": "rooms_ch3_ch4",
+ "engineRules": "cw_v1",
+ "rooms": [
+  {
+   "chapter": "CHP-03",
+   "tier": "Medium",
+   "type": "Tutorial",
+   "targetIntensity": 3,
+   "firstTryTargetPct": 86,
+   "expectedTimeSec": 80,
+   "storyBeat": "STB-019",
+   "music": "MUS-007",
+   "tutorial": [
+    "TUT-013"
+   ],
+   "accessibilityVariant": "standard",
+   "kip": [
+    2,
+    1
+   ],
+   "exit": [
+    17,
+    11
+   ],
+   "hubs": [
+    {
+     "id": "H1",
+     "cell": [
+      4,
+      8
+     ],
+     "baskets": 1,
+     "pulleys": 1,
+     "ports": 0
+    },
+    {
+     "id": "H2",
+     "cell": [
+      12,
+      7
+     ],
+     "baskets": 0,
+     "pulleys": 0,
+     "ports": 1
+    }
+   ],
+   "weights": [
+    {
+     "id": "W1",
+     "mass": 6
+    }
+   ],
+   "pulleys": [
+    {
+     "id": "K1"
+    }
+   ],
+   "structures": [
+    {
+     "id": "S1",
+     "name": "Great Lift",
+     "kind": "lift",
+     "demand": 6,
+     "required": true,
+     "upCells": 2,
+     "cell": [
+      17,
+      10
+     ]
+    }
+   ],
+   "initialRig": {
+    "weightsAt": {},
+    "pulleysAt": {},
+    "structureHub": {},
+    "links": []
+   },
+   "id": "LVL-03-01",
+   "order": 13,
+   "title": "The First Counterweight",
+   "landmark": "WR-013",
+   "intended": {
+    "actions": [
+     [
+      "place_weight",
+      "W1",
+      "H1",
+      0
+     ],
+     [
+      "place_pulley",
+      "H1",
+      0
+     ],
+     [
+      "attach_structure",
+      "S1",
+      "H2"
+     ],
+     [
+      "set_link",
+      "H1",
+      "H2"
+     ]
+    ],
+    "rig": {
+     "weightsAt": {
+      "H1": [
+       "W1"
+      ],
+      "H2": []
+     },
+     "pulleysAt": {
+      "H1": [
+       "K"
+      ],
+      "H2": []
+     },
+     "structureHub": {
+      "S1": "H2"
+     },
+     "links": [
+      [
+       "H1",
+       "H2"
+      ]
+     ]
+    },
+    "editCount": 4,
+    "evaluation": {
+     "states": {
+      "S1": true
+     },
+     "downedRequired": [],
+     "hubs": {
+      "H1": {
+       "weightSum": 6,
+       "kits": 1,
+       "ratio": 2,
+       "incoming": 0,
+       "available": 12,
+       "funded": [],
+       "surplus": 12,
+       "transfer": 6,
+       "attached": []
+      },
+      "H2": {
+       "weightSum": 0,
+       "kits": 0,
+       "ratio": 1,
+       "incoming": 6,
+       "available": 6,
+       "funded": [
+        "S1"
+       ],
+       "surplus": 0,
+       "transfer": 0,
+       "attached": [
+        "S1"
+       ]
+      }
+     }
+    },
+    "verifiedWith": "cw_core BFS (design-time)"
+   },
+   "hints": {
+    "tier1": "No structure hangs on H1.",
+    "tier2": "Place the 6-weight and Pulley Kit on H1 (12 power), link H1 to H2, and rope the Great Lift to H2.",
+    "tier3": [
+     "Place counterweight W1 (mass 6) in Hub H1's basket slot 1.",
+     "Place a Pulley Kit in Hub H1's pulley slot 1.",
+     "Rope the Great Lift (S1) to Hub H2's drive port.",
+     "Link Hub H1's Out port to Hub H2's In port."
+    ]
+   }
+  },
+  {
+   "chapter": "CHP-03",
+   "tier": "Medium",
+   "type": "Standard",
+   "targetIntensity": 3,
+   "firstTryTargetPct": 78,
+   "expectedTimeSec": 100,
+   "storyBeat": "STB-020",
+   "music": "MUS-007",
+   "tutorial": [],
+   "accessibilityVariant": "standard",
+   "kip": [
+    2,
+    1
+   ],
+   "exit": [
+    17,
+    11
+   ],
+   "hubs": [
+    {
+     "id": "H1",
+     "cell": [
+      4,
+      7
+     ],
+     "baskets": 1,
+     "pulleys": 1,
+     "ports": 1
+    },
+    {
+     "id": "H2",
+     "cell": [
+      11,
+      7
+     ],
+     "baskets": 1,
+     "pulleys": 0,
+     "ports": 1
+    }
+   ],
+   "weights": [
+    {
+     "id": "W1",
+     "mass": 5
+    },
+    {
+     "id": "W2",
+     "mass": 3
+    }
+   ],
+   "pulleys": [
+    {
+     "id": "K1"
+    }
+   ],
+   "structures": [
+    {
+     "id": "S1",
+     "name": "District Lift",
+     "kind": "lift",
+     "demand": 6,
+     "required": true,
+     "upCells": 2,
+     "cell": [
+      17,
+      10
+     ]
+    },
+    {
+     "id": "S2",
+     "name": "Foundry Homes",
+     "kind": "homes",
+     "demand": 3,
+     "required": true,
+     "upCells": 1,
+     "cell": [
+      12,
+      5
+     ]
+    }
+   ],
+   "initialRig": {
+    "weightsAt": {
+     "H1": [
+      "W1"
+     ],
+     "H2": [
+      "W2"
+     ]
+    },
+    "pulleysAt": {},
+    "structureHub": {},
+    "links": []
+   },
+   "id": "LVL-03-02",
+   "order": 14,
+   "title": "Two Districts, One Weight",
+   "landmark": "WR-014",
+   "intended": {
+    "actions": [
+     [
+      "place_pulley",
+      "H1",
+      0
+     ],
+     [
+      "attach_structure",
+      "S1",
+      "H1"
+     ],
+     [
+      "attach_structure",
+      "S2",
+      "H2"
+     ]
+    ],
+    "rig": {
+     "weightsAt": {
+      "H1": [
+       "W1"
+      ],
+      "H2": [
+       "W2"
+      ]
+     },
+     "pulleysAt": {
+      "H1": [
+       "K"
+      ],
+      "H2": []
+     },
+     "structureHub": {
+      "S1": "H1",
+      "S2": "H2"
+     },
+     "links": []
+    },
+    "editCount": 3,
+    "evaluation": {
+     "states": {
+      "S1": true,
+      "S2": true
+     },
+     "downedRequired": [],
+     "hubs": {
+      "H1": {
+       "weightSum": 5,
+       "kits": 1,
+       "ratio": 2,
+       "incoming": 0,
+       "available": 10,
+       "funded": [
+        "S1"
+       ],
+       "surplus": 4,
+       "transfer": 0,
+       "attached": [
+        "S1"
+       ]
+      },
+      "H2": {
+       "weightSum": 3,
+       "kits": 0,
+       "ratio": 1,
+       "incoming": 0,
+       "available": 3,
+       "funded": [
+        "S2"
+       ],
+       "surplus": 0,
+       "transfer": 0,
+       "attached": [
+        "S2"
+       ]
+      }
+     }
+    },
+    "verifiedWith": "cw_core BFS (design-time)"
+   },
+   "hints": {
+    "tier1": "One hub has a pulley slot.",
+    "tier2": "Put the Pulley Kit on H1 (5x2=10) for the Lift (6); rope Foundry Homes to H2's 3-weight.",
+    "tier3": [
+     "Place a Pulley Kit in Hub H1's pulley slot 1.",
+     "Rope the District Lift (S1) to Hub H1's drive port.",
+     "Rope the Foundry Homes (S2) to Hub H2's drive port."
+    ]
+   }
+  },
+  {
+   "chapter": "CHP-03",
+   "tier": "Medium",
+   "type": "Standard",
+   "targetIntensity": 4,
+   "firstTryTargetPct": 74,
+   "expectedTimeSec": 115,
+   "storyBeat": "STB-021",
+   "music": "MUS-007",
+   "tutorial": [
+    "TUT-014"
+   ],
+   "accessibilityVariant": "standard",
+   "kip": [
+    2,
+    1
+   ],
+   "exit": [
+    17,
+    11
+   ],
+   "hubs": [
+    {
+     "id": "H1",
+     "cell": [
+      3,
+      8
+     ],
+     "baskets": 1,
+     "pulleys": 1,
+     "ports": 0
+    },
+    {
+     "id": "H2",
+     "cell": [
+      9,
+      8
+     ],
+     "baskets": 0,
+     "pulleys": 0,
+     "ports": 1
+    },
+    {
+     "id": "H3",
+     "cell": [
+      15,
+      7
+     ],
+     "baskets": 0,
+     "pulleys": 0,
+     "ports": 1
+    }
+   ],
+   "weights": [
+    {
+     "id": "W1",
+     "mass": 8
+    }
+   ],
+   "pulleys": [
+    {
+     "id": "K1"
+    }
+   ],
+   "structures": [
+    {
+     "id": "S1",
+     "name": "Gear Garden",
+     "kind": "garden",
+     "demand": 3,
+     "required": true,
+     "upCells": 1,
+     "cell": [
+      16,
+      6
+     ]
+    },
+    {
+     "id": "S2",
+     "name": "Upper Lift",
+     "kind": "lift",
+     "demand": 2,
+     "required": true,
+     "upCells": 2,
+     "cell": [
+      17,
+      10
+     ]
+    }
+   ],
+   "initialRig": {
+    "weightsAt": {
+     "H1": [
+      "W1"
+     ]
+    },
+    "pulleysAt": {
+     "H1": [
+      true
+     ]
+    },
+    "structureHub": {},
+    "links": [
+     [
+      "H1",
+      "H2"
+     ]
+    ]
+   },
+   "id": "LVL-03-03",
+   "order": 15,
+   "title": "The Chain",
+   "landmark": "WR-015",
+   "intended": {
+    "actions": [
+     [
+      "attach_structure",
+      "S1",
+      "H2"
+     ],
+     [
+      "attach_structure",
+      "S2",
+      "H3"
+     ],
+     [
+      "set_link",
+      "H2",
+      "H3"
+     ]
+    ],
+    "rig": {
+     "weightsAt": {
+      "H1": [
+       "W1"
+      ],
+      "H2": [],
+      "H3": []
+     },
+     "pulleysAt": {
+      "H1": [
+       "K"
+      ],
+      "H2": [],
+      "H3": []
+     },
+     "structureHub": {
+      "S1": "H2",
+      "S2": "H3"
+     },
+     "links": [
+      [
+       "H1",
+       "H2"
+      ],
+      [
+       "H2",
+       "H3"
+      ]
+     ]
+    },
+    "editCount": 3,
+    "evaluation": {
+     "states": {
+      "S1": true,
+      "S2": true
+     },
+     "downedRequired": [],
+     "hubs": {
+      "H1": {
+       "weightSum": 8,
+       "kits": 1,
+       "ratio": 2,
+       "incoming": 0,
+       "available": 16,
+       "funded": [],
+       "surplus": 16,
+       "transfer": 8,
+       "attached": []
+      },
+      "H2": {
+       "weightSum": 0,
+       "kits": 0,
+       "ratio": 1,
+       "incoming": 8,
+       "available": 8,
+       "funded": [
+        "S1"
+       ],
+       "surplus": 5,
+       "transfer": 2,
+       "attached": [
+        "S1"
+       ]
+      },
+      "H3": {
+       "weightSum": 0,
+       "kits": 0,
+       "ratio": 1,
+       "incoming": 2,
+       "available": 2,
+       "funded": [
+        "S2"
+       ],
+       "surplus": 0,
+       "transfer": 0,
+       "attached": [
+        "S2"
+       ]
+      }
+     }
+    },
+    "verifiedWith": "cw_core BFS (design-time)"
+   },
+   "hints": {
+    "tier1": "H2 sits between H1 and H3 on the chain.",
+    "tier2": "Rope Gear Garden to H2 and Upper Lift to H3, then link H2 to H3 so 2 spare power reaches H3.",
+    "tier3": [
+     "Rope the Gear Garden (S1) to Hub H2's drive port.",
+     "Rope the Upper Lift (S2) to Hub H3's drive port.",
+     "Link Hub H2's Out port to Hub H3's In port."
+    ]
+   }
+  },
+  {
+   "chapter": "CHP-03",
+   "tier": "Hard",
+   "type": "Story",
+   "targetIntensity": 4,
+   "firstTryTargetPct": 66,
+   "expectedTimeSec": 155,
+   "storyBeat": "STB-022",
+   "music": "MUS-007",
+   "tutorial": [],
+   "accessibilityVariant": "standard",
+   "kip": [
+    2,
+    1
+   ],
+   "exit": [
+    17,
+    11
+   ],
+   "hubs": [
+    {
+     "id": "H1",
+     "cell": [
+      4,
+      7
+     ],
+     "baskets": 1,
+     "pulleys": 1,
+     "ports": 1
+    },
+    {
+     "id": "H2",
+     "cell": [
+      11,
+      7
+     ],
+     "baskets": 1,
+     "pulleys": 1,
+     "ports": 1
+    }
+   ],
+   "weights": [
+    {
+     "id": "W1",
+     "mass": 7
+    },
+    {
+     "id": "W2",
+     "mass": 2
+    }
+   ],
+   "pulleys": [
+    {
+     "id": "K1"
+    }
+   ],
+   "structures": [
+    {
+     "id": "S1",
+     "name": "Keeper's Lift",
+     "kind": "lift",
+     "demand": 7,
+     "required": true,
+     "upCells": 2,
+     "cell": [
+      17,
+      10
+     ]
+    },
+    {
+     "id": "S2",
+     "name": "Foundry Homes",
+     "kind": "homes",
+     "demand": 4,
+     "required": true,
+     "upCells": 1,
+     "cell": [
+      12,
+      5
+     ]
+    }
+   ],
+   "initialRig": {
+    "weightsAt": {
+     "H1": [
+      "W1"
+     ],
+     "H2": [
+      "W2"
+     ]
+    },
+    "pulleysAt": {},
+    "structureHub": {},
+    "links": []
+   },
+   "id": "LVL-03-04",
+   "order": 16,
+   "title": "The Keeper's Counterweight",
+   "landmark": "WR-016",
+   "intended": {
+    "actions": [
+     [
+      "place_pulley",
+      "H2",
+      0
+     ],
+     [
+      "attach_structure",
+      "S1",
+      "H1"
+     ],
+     [
+      "attach_structure",
+      "S2",
+      "H2"
+     ]
+    ],
+    "rig": {
+     "weightsAt": {
+      "H1": [
+       "W1"
+      ],
+      "H2": [
+       "W2"
+      ]
+     },
+     "pulleysAt": {
+      "H1": [
+       null
+      ],
+      "H2": [
+       "K"
+      ]
+     },
+     "structureHub": {
+      "S1": "H1",
+      "S2": "H2"
+     },
+     "links": []
+    },
+    "editCount": 3,
+    "evaluation": {
+     "states": {
+      "S1": true,
+      "S2": true
+     },
+     "downedRequired": [],
+     "hubs": {
+      "H1": {
+       "weightSum": 7,
+       "kits": 0,
+       "ratio": 1,
+       "incoming": 0,
+       "available": 7,
+       "funded": [
+        "S1"
+       ],
+       "surplus": 0,
+       "transfer": 0,
+       "attached": [
+        "S1"
+       ]
+      },
+      "H2": {
+       "weightSum": 2,
+       "kits": 1,
+       "ratio": 2,
+       "incoming": 0,
+       "available": 4,
+       "funded": [
+        "S2"
+       ],
+       "surplus": 0,
+       "transfer": 0,
+       "attached": [
+        "S2"
+       ]
+      }
+     }
+    },
+    "verifiedWith": "cw_core BFS (design-time)"
+   },
+   "hints": {
+    "tier1": "One weight already matches its structure; the small one needs help.",
+    "tier2": "Place the Pulley Kit on H2 (2x2=4) for Foundry Homes; rope Keeper's Lift to H1's 7-weight.",
+    "tier3": [
+     "Place a Pulley Kit in Hub H2's pulley slot 1.",
+     "Rope the Keeper's Lift (S1) to Hub H1's drive port.",
+     "Rope the Foundry Homes (S2) to Hub H2's drive port."
+    ]
+   }
+  },
+  {
+   "chapter": "CHP-03",
+   "tier": "Easy",
+   "type": "Relief",
+   "targetIntensity": 2,
+   "firstTryTargetPct": 86,
+   "expectedTimeSec": 75,
+   "storyBeat": "STB-023",
+   "music": "MUS-007",
+   "tutorial": [],
+   "accessibilityVariant": "standard",
+   "kip": [
+    2,
+    1
+   ],
+   "exit": [
+    17,
+    11
+   ],
+   "hubs": [
+    {
+     "id": "H1",
+     "cell": [
+      4,
+      7
+     ],
+     "baskets": 1,
+     "pulleys": 1,
+     "ports": 1
+    },
+    {
+     "id": "H2",
+     "cell": [
+      11,
+      7
+     ],
+     "baskets": 1,
+     "pulleys": 0,
+     "ports": 1
+    }
+   ],
+   "weights": [
+    {
+     "id": "W1",
+     "mass": 4
+    },
+    {
+     "id": "W2",
+     "mass": 2
+    }
+   ],
+   "pulleys": [
+    {
+     "id": "K1"
+    }
+   ],
+   "structures": [
+    {
+     "id": "S1",
+     "name": "Gear Lift",
+     "kind": "lift",
+     "demand": 6,
+     "required": true,
+     "upCells": 2,
+     "cell": [
+      17,
+      10
+     ]
+    },
+    {
+     "id": "S2",
+     "name": "Steam Garden",
+     "kind": "garden",
+     "demand": 2,
+     "required": true,
+     "upCells": 1,
+     "cell": [
+      16,
+      6
+     ]
+    }
+   ],
+   "initialRig": {
+    "weightsAt": {
+     "H1": [
+      "W1"
+     ],
+     "H2": [
+      "W2"
+     ]
+    },
+    "pulleysAt": {},
+    "structureHub": {},
+    "links": []
+   },
+   "id": "LVL-03-05",
+   "order": 17,
+   "title": "A Steady Load",
+   "landmark": "WR-017",
+   "intended": {
+    "actions": [
+     [
+      "place_pulley",
+      "H1",
+      0
+     ],
+     [
+      "attach_structure",
+      "S1",
+      "H1"
+     ],
+     [
+      "attach_structure",
+      "S2",
+      "H2"
+     ]
+    ],
+    "rig": {
+     "weightsAt": {
+      "H1": [
+       "W1"
+      ],
+      "H2": [
+       "W2"
+      ]
+     },
+     "pulleysAt": {
+      "H1": [
+       "K"
+      ],
+      "H2": []
+     },
+     "structureHub": {
+      "S1": "H1",
+      "S2": "H2"
+     },
+     "links": []
+    },
+    "editCount": 3,
+    "evaluation": {
+     "states": {
+      "S1": true,
+      "S2": true
+     },
+     "downedRequired": [],
+     "hubs": {
+      "H1": {
+       "weightSum": 4,
+       "kits": 1,
+       "ratio": 2,
+       "incoming": 0,
+       "available": 8,
+       "funded": [
+        "S1"
+       ],
+       "surplus": 2,
+       "transfer": 0,
+       "attached": [
+        "S1"
+       ]
+      },
+      "H2": {
+       "weightSum": 2,
+       "kits": 0,
+       "ratio": 1,
+       "incoming": 0,
+       "available": 2,
+       "funded": [
+        "S2"
+       ],
+       "surplus": 0,
+       "transfer": 0,
+       "attached": [
+        "S2"
+       ]
+      }
+     }
+    },
+    "verifiedWith": "cw_core BFS (design-time)"
+   },
+   "hints": {
+    "tier1": "The Lift needs 6 power; the 4-weight is half there.",
+    "tier2": "Put the Pulley Kit on H1 (4x2=8) for the Lift; keep Steam Garden on H2's 2-weight.",
+    "tier3": [
+     "Place a Pulley Kit in Hub H1's pulley slot 1.",
+     "Rope the Gear Lift (S1) to Hub H1's drive port.",
+     "Rope the Steam Garden (S2) to Hub H2's drive port."
+    ]
+   }
+  },
+  {
+   "chapter": "CHP-03",
+   "tier": "Hard",
+   "type": "Finale",
+   "targetIntensity": 4,
+   "firstTryTargetPct": 60,
+   "expectedTimeSec": 190,
+   "storyBeat": "STB-024",
+   "music": "MUS-007",
+   "tutorial": [],
+   "accessibilityVariant": "standard",
+   "kip": [
+    2,
+    1
+   ],
+   "exit": [
+    17,
+    11
+   ],
+   "hubs": [
+    {
+     "id": "H1",
+     "cell": [
+      4,
+      7
+     ],
+     "baskets": 1,
+     "pulleys": 1,
+     "ports": 2
+    },
+    {
+     "id": "H2",
+     "cell": [
+      12,
+      7
+     ],
+     "baskets": 1,
+     "pulleys": 0,
+     "ports": 1
+    }
+   ],
+   "weights": [
+    {
+     "id": "W1",
+     "mass": 4
+    },
+    {
+     "id": "W2",
+     "mass": 3
+    }
+   ],
+   "pulleys": [
+    {
+     "id": "K1"
+    }
+   ],
+   "structures": [
+    {
+     "id": "S1",
+     "name": "Great Lift",
+     "kind": "lift",
+     "demand": 6,
+     "required": true,
+     "upCells": 2,
+     "cell": [
+      17,
+      10
+     ]
+    },
+    {
+     "id": "S2",
+     "name": "Aqueduct Garden",
+     "kind": "garden",
+     "demand": 2,
+     "required": true,
+     "upCells": 1,
+     "cell": [
+      16,
+      6
+     ]
+    },
+    {
+     "id": "S3",
+     "name": "Foundry Homes",
+     "kind": "homes",
+     "demand": 3,
+     "required": true,
+     "upCells": 1,
+     "cell": [
+      12,
+      5
+     ]
+    }
+   ],
+   "initialRig": {
+    "weightsAt": {
+     "H1": [
+      "W1"
+     ],
+     "H2": [
+      "W2"
+     ]
+    },
+    "pulleysAt": {},
+    "structureHub": {},
+    "links": []
+   },
+   "id": "LVL-03-06",
+   "order": 18,
+   "title": "The Great Mechanism",
+   "landmark": "WR-018",
+   "intended": {
+    "actions": [
+     [
+      "place_pulley",
+      "H1",
+      0
+     ],
+     [
+      "attach_structure",
+      "S1",
+      "H1"
+     ],
+     [
+      "attach_structure",
+      "S2",
+      "H1"
+     ],
+     [
+      "attach_structure",
+      "S3",
+      "H2"
+     ]
+    ],
+    "rig": {
+     "weightsAt": {
+      "H1": [
+       "W1"
+      ],
+      "H2": [
+       "W2"
+      ]
+     },
+     "pulleysAt": {
+      "H1": [
+       "K"
+      ],
+      "H2": []
+     },
+     "structureHub": {
+      "S1": "H1",
+      "S2": "H1",
+      "S3": "H2"
+     },
+     "links": []
+    },
+    "editCount": 4,
+    "evaluation": {
+     "states": {
+      "S1": true,
+      "S2": true,
+      "S3": true
+     },
+     "downedRequired": [],
+     "hubs": {
+      "H1": {
+       "weightSum": 4,
+       "kits": 1,
+       "ratio": 2,
+       "incoming": 0,
+       "available": 8,
+       "funded": [
+        "S2",
+        "S1"
+       ],
+       "surplus": 0,
+       "transfer": 0,
+       "attached": [
+        "S2",
+        "S1"
+       ]
+      },
+      "H2": {
+       "weightSum": 3,
+       "kits": 0,
+       "ratio": 1,
+       "incoming": 0,
+       "available": 3,
+       "funded": [
+        "S3"
+       ],
+       "surplus": 0,
+       "transfer": 0,
+       "attached": [
+        "S3"
+       ]
+      }
+     }
+    },
+    "verifiedWith": "cw_core BFS (design-time)"
+   },
+   "hints": {
+    "tier1": "H1 carries two structures; its power must cover both.",
+    "tier2": "Place the Pulley Kit on H1 (4x2=8) and rope Garden (2) and Lift (6) to H1; rope Foundry Homes to H2 (3).",
+    "tier3": [
+     "Place a Pulley Kit in Hub H1's pulley slot 1.",
+     "Rope the Great Lift (S1) to Hub H1's drive port.",
+     "Rope the Aqueduct Garden (S2) to Hub H1's drive port.",
+     "Rope the Foundry Homes (S3) to Hub H2's drive port."
+    ]
+   }
+  },
+  {
+   "chapter": "CHP-04",
+   "tier": "Medium",
+   "type": "Tutorial",
+   "targetIntensity": 3,
+   "firstTryTargetPct": 84,
+   "expectedTimeSec": 95,
+   "storyBeat": "STB-027",
+   "music": "MUS-009",
+   "tutorial": [
+    "TUT-015"
+   ],
+   "accessibilityVariant": "standard",
+   "kip": [
+    2,
+    1
+   ],
+   "exit": [
+    17,
+    11
+   ],
+   "hubs": [
+    {
+     "id": "H1",
+     "cell": [
+      5,
+      7
+     ],
+     "baskets": 1,
+     "pulleys": 1,
+     "ports": 2
+    }
+   ],
+   "weights": [
+    {
+     "id": "W1",
+     "mass": 6
+    }
+   ],
+   "pulleys": [
+    {
+     "id": "K1"
+    }
+   ],
+   "structures": [
+    {
+     "id": "S1",
+     "name": "Control Lift",
+     "kind": "lift",
+     "demand": 7,
+     "required": true,
+     "upCells": 2,
+     "cell": [
+      17,
+      10
+     ]
+    },
+    {
+     "id": "S2",
+     "name": "Crown Garden",
+     "kind": "garden",
+     "demand": 4,
+     "required": true,
+     "upCells": 1,
+     "cell": [
+      16,
+      6
+     ]
+    }
+   ],
+   "initialRig": {
+    "weightsAt": {
+     "H1": [
+      "W1"
+     ]
+    },
+    "pulleysAt": {},
+    "structureHub": {},
+    "links": []
+   },
+   "id": "LVL-04-01",
+   "order": 19,
+   "title": "The Control Lift",
+   "landmark": "WR-019",
+   "intended": {
+    "actions": [
+     [
+      "place_pulley",
+      "H1",
+      0
+     ],
+     [
+      "attach_structure",
+      "S1",
+      "H1"
+     ],
+     [
+      "attach_structure",
+      "S2",
+      "H1"
+     ]
+    ],
+    "rig": {
+     "weightsAt": {
+      "H1": [
+       "W1"
+      ]
+     },
+     "pulleysAt": {
+      "H1": [
+       "K"
+      ]
+     },
+     "structureHub": {
+      "S1": "H1",
+      "S2": "H1"
+     },
+     "links": []
+    },
+    "editCount": 3,
+    "evaluation": {
+     "states": {
+      "S1": true,
+      "S2": true
+     },
+     "downedRequired": [],
+     "hubs": {
+      "H1": {
+       "weightSum": 6,
+       "kits": 1,
+       "ratio": 2,
+       "incoming": 0,
+       "available": 12,
+       "funded": [
+        "S2",
+        "S1"
+       ],
+       "surplus": 1,
+       "transfer": 0,
+       "attached": [
+        "S2",
+        "S1"
+       ]
+      }
+     }
+    },
+    "verifiedWith": "cw_core BFS (design-time)"
+   },
+   "hints": {
+    "tier1": "Six weight against eleven demand.",
+    "tier2": "Place the Pulley Kit on H1 (6x2=12), then rope both Control Lift (7) and Crown Garden (4) to H1.",
+    "tier3": [
+     "Place a Pulley Kit in Hub H1's pulley slot 1.",
+     "Rope the Control Lift (S1) to Hub H1's drive port.",
+     "Rope the Crown Garden (S2) to Hub H1's drive port."
+    ]
+   }
+  },
+  {
+   "chapter": "CHP-04",
+   "tier": "Hard",
+   "type": "Standard",
+   "targetIntensity": 4,
+   "firstTryTargetPct": 70,
+   "expectedTimeSec": 140,
+   "storyBeat": "STB-028",
+   "music": "MUS-009",
+   "tutorial": [],
+   "accessibilityVariant": "standard",
+   "kip": [
+    2,
+    1
+   ],
+   "exit": [
+    17,
+    11
+   ],
+   "hubs": [
+    {
+     "id": "H1",
+     "cell": [
+      4,
+      7
+     ],
+     "baskets": 1,
+     "pulleys": 1,
+     "ports": 1
+    },
+    {
+     "id": "H2",
+     "cell": [
+      11,
+      7
+     ],
+     "baskets": 1,
+     "pulleys": 0,
+     "ports": 2
+    }
+   ],
+   "weights": [
+    {
+     "id": "W1",
+     "mass": 4
+    },
+    {
+     "id": "W2",
+     "mass": 4
+    }
+   ],
+   "pulleys": [
+    {
+     "id": "K1"
+    }
+   ],
+   "structures": [
+    {
+     "id": "S1",
+     "name": "Crown Lift",
+     "kind": "lift",
+     "demand": 5,
+     "required": true,
+     "upCells": 2,
+     "cell": [
+      17,
+      10
+     ]
+    },
+    {
+     "id": "S2",
+     "name": "Lantern Homes",
+     "kind": "homes",
+     "demand": 2,
+     "required": true,
+     "upCells": 1,
+     "cell": [
+      12,
+      5
+     ]
+    },
+    {
+     "id": "S3",
+     "name": "Roof Garden",
+     "kind": "garden",
+     "demand": 2,
+     "required": true,
+     "upCells": 1,
+     "cell": [
+      16,
+      6
+     ]
+    }
+   ],
+   "initialRig": {
+    "weightsAt": {
+     "H1": [
+      "W1"
+     ],
+     "H2": [
+      "W2"
+     ]
+    },
+    "pulleysAt": {},
+    "structureHub": {},
+    "links": []
+   },
+   "id": "LVL-04-02",
+   "order": 20,
+   "title": "Two Districts",
+   "landmark": "WR-020",
+   "intended": {
+    "actions": [
+     [
+      "place_pulley",
+      "H1",
+      0
+     ],
+     [
+      "attach_structure",
+      "S1",
+      "H1"
+     ],
+     [
+      "attach_structure",
+      "S2",
+      "H2"
+     ],
+     [
+      "attach_structure",
+      "S3",
+      "H2"
+     ]
+    ],
+    "rig": {
+     "weightsAt": {
+      "H1": [
+       "W1"
+      ],
+      "H2": [
+       "W2"
+      ]
+     },
+     "pulleysAt": {
+      "H1": [
+       "K"
+      ],
+      "H2": []
+     },
+     "structureHub": {
+      "S1": "H1",
+      "S2": "H2",
+      "S3": "H2"
+     },
+     "links": []
+    },
+    "editCount": 4,
+    "evaluation": {
+     "states": {
+      "S1": true,
+      "S2": true,
+      "S3": true
+     },
+     "downedRequired": [],
+     "hubs": {
+      "H1": {
+       "weightSum": 4,
+       "kits": 1,
+       "ratio": 2,
+       "incoming": 0,
+       "available": 8,
+       "funded": [
+        "S1"
+       ],
+       "surplus": 3,
+       "transfer": 0,
+       "attached": [
+        "S1"
+       ]
+      },
+      "H2": {
+       "weightSum": 4,
+       "kits": 0,
+       "ratio": 1,
+       "incoming": 0,
+       "available": 4,
+       "funded": [
+        "S2",
+        "S3"
+       ],
+       "surplus": 0,
+       "transfer": 0,
+       "attached": [
+        "S2",
+        "S3"
+       ]
+      }
+     }
+    },
+    "verifiedWith": "cw_core BFS (design-time)"
+   },
+   "hints": {
+    "tier1": "H2 has two drive ports and 4 power.",
+    "tier2": "Place the Pulley Kit on H1 (8 power) for the Lift; rope both 2-demand structures to H2's 4-weight.",
+    "tier3": [
+     "Place a Pulley Kit in Hub H1's pulley slot 1.",
+     "Rope the Crown Lift (S1) to Hub H1's drive port.",
+     "Rope the Lantern Homes (S2) to Hub H2's drive port.",
+     "Rope the Roof Garden (S3) to Hub H2's drive port."
+    ]
+   }
+  },
+  {
+   "chapter": "CHP-04",
+   "tier": "Hard",
+   "type": "Story",
+   "targetIntensity": 4,
+   "firstTryTargetPct": 66,
+   "expectedTimeSec": 150,
+   "storyBeat": "STB-029",
+   "music": "MUS-009",
+   "tutorial": [],
+   "accessibilityVariant": "standard",
+   "kip": [
+    2,
+    1
+   ],
+   "exit": [
+    17,
+    11
+   ],
+   "hubs": [
+    {
+     "id": "H1",
+     "cell": [
+      3,
+      8
+     ],
+     "baskets": 1,
+     "pulleys": 1,
+     "ports": 1
+    },
+    {
+     "id": "H2",
+     "cell": [
+      9,
+      8
+     ],
+     "baskets": 1,
+     "pulleys": 0,
+     "ports": 1
+    },
+    {
+     "id": "H3",
+     "cell": [
+      15,
+      7
+     ],
+     "baskets": 0,
+     "pulleys": 0,
+     "ports": 1
+    }
+   ],
+   "weights": [
+    {
+     "id": "W1",
+     "mass": 8
+    },
+    {
+     "id": "W2",
+     "mass": 4
+    }
+   ],
+   "pulleys": [
+    {
+     "id": "K1"
+    }
+   ],
+   "structures": [
+    {
+     "id": "S1",
+     "name": "Crown Lift",
+     "kind": "lift",
+     "demand": 8,
+     "required": true,
+     "upCells": 2,
+     "cell": [
+      17,
+      10
+     ]
+    },
+    {
+     "id": "S2",
+     "name": "Lantern Homes",
+     "kind": "homes",
+     "demand": 5,
+     "required": true,
+     "upCells": 1,
+     "cell": [
+      12,
+      5
+     ]
+    },
+    {
+     "id": "S3",
+     "name": "Crown Garden",
+     "kind": "garden",
+     "demand": 1,
+     "required": true,
+     "upCells": 1,
+     "cell": [
+      16,
+      6
+     ]
+    }
+   ],
+   "initialRig": {
+    "weightsAt": {
+     "H1": [
+      "W1"
+     ],
+     "H2": [
+      "W2"
+     ]
+    },
+    "pulleysAt": {
+     "H1": [
+      true
+     ]
+    },
+    "structureHub": {},
+    "links": [
+     [
+      "H1",
+      "H2"
+     ]
+    ]
+   },
+   "id": "LVL-04-03",
+   "order": 21,
+   "title": "The Great Chain",
+   "landmark": "WR-021",
+   "intended": {
+    "actions": [
+     [
+      "attach_structure",
+      "S1",
+      "H1"
+     ],
+     [
+      "attach_structure",
+      "S2",
+      "H2"
+     ],
+     [
+      "attach_structure",
+      "S3",
+      "H3"
+     ],
+     [
+      "set_link",
+      "H2",
+      "H3"
+     ]
+    ],
+    "rig": {
+     "weightsAt": {
+      "H1": [
+       "W1"
+      ],
+      "H2": [
+       "W2"
+      ],
+      "H3": []
+     },
+     "pulleysAt": {
+      "H1": [
+       "K"
+      ],
+      "H2": [],
+      "H3": []
+     },
+     "structureHub": {
+      "S1": "H1",
+      "S2": "H2",
+      "S3": "H3"
+     },
+     "links": [
+      [
+       "H1",
+       "H2"
+      ],
+      [
+       "H2",
+       "H3"
+      ]
+     ]
+    },
+    "editCount": 4,
+    "evaluation": {
+     "states": {
+      "S1": true,
+      "S2": true,
+      "S3": true
+     },
+     "downedRequired": [],
+     "hubs": {
+      "H1": {
+       "weightSum": 8,
+       "kits": 1,
+       "ratio": 2,
+       "incoming": 0,
+       "available": 16,
+       "funded": [
+        "S1"
+       ],
+       "surplus": 8,
+       "transfer": 4,
+       "attached": [
+        "S1"
+       ]
+      },
+      "H2": {
+       "weightSum": 4,
+       "kits": 0,
+       "ratio": 1,
+       "incoming": 4,
+       "available": 8,
+       "funded": [
+        "S2"
+       ],
+       "surplus": 3,
+       "transfer": 1,
+       "attached": [
+        "S2"
+       ]
+      },
+      "H3": {
+       "weightSum": 0,
+       "kits": 0,
+       "ratio": 1,
+       "incoming": 1,
+       "available": 1,
+       "funded": [
+        "S3"
+       ],
+       "surplus": 0,
+       "transfer": 0,
+       "attached": [
+        "S3"
+       ]
+      }
+     }
+    },
+    "verifiedWith": "cw_core BFS (design-time)"
+   },
+   "hints": {
+    "tier1": "Direct H1 to H3 starves H2's homes; keep the chain.",
+    "tier2": "Rope Lift to H1 and Homes to H2, link H2 to H3 (H2 passes 1), and rope Garden to H3.",
+    "tier3": [
+     "Rope the Crown Lift (S1) to Hub H1's drive port.",
+     "Rope the Lantern Homes (S2) to Hub H2's drive port.",
+     "Rope the Crown Garden (S3) to Hub H3's drive port.",
+     "Link Hub H2's Out port to Hub H3's In port."
+    ]
+   }
+  },
+  {
+   "chapter": "CHP-04",
+   "tier": "Easy",
+   "type": "Relief",
+   "targetIntensity": 2,
+   "firstTryTargetPct": 86,
+   "expectedTimeSec": 75,
+   "storyBeat": "STB-030",
+   "music": "MUS-009",
+   "tutorial": [],
+   "accessibilityVariant": "standard",
+   "kip": [
+    2,
+    1
+   ],
+   "exit": [
+    17,
+    11
+   ],
+   "hubs": [
+    {
+     "id": "H1",
+     "cell": [
+      4,
+      7
+     ],
+     "baskets": 1,
+     "pulleys": 0,
+     "ports": 1
+    },
+    {
+     "id": "H2",
+     "cell": [
+      11,
+      7
+     ],
+     "baskets": 1,
+     "pulleys": 1,
+     "ports": 1
+    }
+   ],
+   "weights": [
+    {
+     "id": "W1",
+     "mass": 3
+    },
+    {
+     "id": "W2",
+     "mass": 2
+    }
+   ],
+   "pulleys": [
+    {
+     "id": "K1"
+    }
+   ],
+   "structures": [
+    {
+     "id": "S1",
+     "name": "Crown Lift",
+     "kind": "lift",
+     "demand": 3,
+     "required": true,
+     "upCells": 2,
+     "cell": [
+      17,
+      10
+     ]
+    },
+    {
+     "id": "S2",
+     "name": "Morning Garden",
+     "kind": "garden",
+     "demand": 4,
+     "required": true,
+     "upCells": 1,
+     "cell": [
+      16,
+      6
+     ]
+    }
+   ],
+   "initialRig": {
+    "weightsAt": {
+     "H1": [
+      "W1"
+     ],
+     "H2": [
+      "W2"
+     ]
+    },
+    "pulleysAt": {},
+    "structureHub": {},
+    "links": []
+   },
+   "id": "LVL-04-04",
+   "order": 22,
+   "title": "A Quiet Morning",
+   "landmark": "WR-022",
+   "intended": {
+    "actions": [
+     [
+      "place_pulley",
+      "H2",
+      0
+     ],
+     [
+      "attach_structure",
+      "S1",
+      "H1"
+     ],
+     [
+      "attach_structure",
+      "S2",
+      "H2"
+     ]
+    ],
+    "rig": {
+     "weightsAt": {
+      "H1": [
+       "W1"
+      ],
+      "H2": [
+       "W2"
+      ]
+     },
+     "pulleysAt": {
+      "H1": [],
+      "H2": [
+       "K"
+      ]
+     },
+     "structureHub": {
+      "S1": "H1",
+      "S2": "H2"
+     },
+     "links": []
+    },
+    "editCount": 3,
+    "evaluation": {
+     "states": {
+      "S1": true,
+      "S2": true
+     },
+     "downedRequired": [],
+     "hubs": {
+      "H1": {
+       "weightSum": 3,
+       "kits": 0,
+       "ratio": 1,
+       "incoming": 0,
+       "available": 3,
+       "funded": [
+        "S1"
+       ],
+       "surplus": 0,
+       "transfer": 0,
+       "attached": [
+        "S1"
+       ]
+      },
+      "H2": {
+       "weightSum": 2,
+       "kits": 1,
+       "ratio": 2,
+       "incoming": 0,
+       "available": 4,
+       "funded": [
+        "S2"
+       ],
+       "surplus": 0,
+       "transfer": 0,
+       "attached": [
+        "S2"
+       ]
+      }
+     }
+    },
+    "verifiedWith": "cw_core BFS (design-time)"
+   },
+   "hints": {
+    "tier1": "The garden needs the pulley; the lift does not.",
+    "tier2": "Place the Pulley Kit on H2 (2x2=4) for Morning Garden; rope Crown Lift to H1's 3-weight.",
+    "tier3": [
+     "Place a Pulley Kit in Hub H2's pulley slot 1.",
+     "Rope the Crown Lift (S1) to Hub H1's drive port.",
+     "Rope the Morning Garden (S2) to Hub H2's drive port."
+    ]
+   }
+  },
+  {
+   "chapter": "CHP-04",
+   "tier": "Hard",
+   "type": "Standard",
+   "targetIntensity": 4,
+   "firstTryTargetPct": 62,
+   "expectedTimeSec": 170,
+   "storyBeat": "STB-031",
+   "music": "MUS-009",
+   "tutorial": [],
+   "accessibilityVariant": "standard",
+   "kip": [
+    2,
+    1
+   ],
+   "exit": [
+    17,
+    11
+   ],
+   "hubs": [
+    {
+     "id": "H1",
+     "cell": [
+      4,
+      7
+     ],
+     "baskets": 1,
+     "pulleys": 1,
+     "ports": 1
+    },
+    {
+     "id": "H2",
+     "cell": [
+      12,
+      7
+     ],
+     "baskets": 1,
+     "pulleys": 0,
+     "ports": 1
+    }
+   ],
+   "weights": [
+    {
+     "id": "W1",
+     "mass": 5
+    },
+    {
+     "id": "W2",
+     "mass": 2
+    }
+   ],
+   "pulleys": [
+    {
+     "id": "K1"
+    }
+   ],
+   "structures": [
+    {
+     "id": "S1",
+     "name": "Crown Lift",
+     "kind": "lift",
+     "demand": 6,
+     "required": true,
+     "upCells": 2,
+     "cell": [
+      17,
+      10
+     ]
+    },
+    {
+     "id": "S2",
+     "name": "Lantern Homes",
+     "kind": "homes",
+     "demand": 4,
+     "required": true,
+     "upCells": 1,
+     "cell": [
+      12,
+      5
+     ]
+    }
+   ],
+   "initialRig": {
+    "weightsAt": {
+     "H1": [
+      "W1"
+     ],
+     "H2": [
+      "W2"
+     ]
+    },
+    "pulleysAt": {},
+    "structureHub": {},
+    "links": []
+   },
+   "id": "LVL-04-05",
+   "order": 23,
+   "title": "The Great Mechanism Stirs",
+   "landmark": "WR-023",
+   "intended": {
+    "actions": [
+     [
+      "place_pulley",
+      "H1",
+      0
+     ],
+     [
+      "attach_structure",
+      "S1",
+      "H1"
+     ],
+     [
+      "attach_structure",
+      "S2",
+      "H2"
+     ],
+     [
+      "set_link",
+      "H1",
+      "H2"
+     ]
+    ],
+    "rig": {
+     "weightsAt": {
+      "H1": [
+       "W1"
+      ],
+      "H2": [
+       "W2"
+      ]
+     },
+     "pulleysAt": {
+      "H1": [
+       "K"
+      ],
+      "H2": []
+     },
+     "structureHub": {
+      "S1": "H1",
+      "S2": "H2"
+     },
+     "links": [
+      [
+       "H1",
+       "H2"
+      ]
+     ]
+    },
+    "editCount": 4,
+    "evaluation": {
+     "states": {
+      "S1": true,
+      "S2": true
+     },
+     "downedRequired": [],
+     "hubs": {
+      "H1": {
+       "weightSum": 5,
+       "kits": 1,
+       "ratio": 2,
+       "incoming": 0,
+       "available": 10,
+       "funded": [
+        "S1"
+       ],
+       "surplus": 4,
+       "transfer": 2,
+       "attached": [
+        "S1"
+       ]
+      },
+      "H2": {
+       "weightSum": 2,
+       "kits": 0,
+       "ratio": 1,
+       "incoming": 2,
+       "available": 4,
+       "funded": [
+        "S2"
+       ],
+       "surplus": 0,
+       "transfer": 0,
+       "attached": [
+        "S2"
+       ]
+      }
+     }
+    },
+    "verifiedWith": "cw_core BFS (design-time)"
+   },
+   "hints": {
+    "tier1": "The 5-weight can feed two hubs.",
+    "tier2": "Place the Pulley Kit on H1 (10 power), link H1 to H2 (2 sent), rope Lift to H1 and Homes to H2 (2+2=4).",
+    "tier3": [
+     "Place a Pulley Kit in Hub H1's pulley slot 1.",
+     "Rope the Crown Lift (S1) to Hub H1's drive port.",
+     "Rope the Lantern Homes (S2) to Hub H2's drive port.",
+     "Link Hub H1's Out port to Hub H2's In port."
+    ]
+   }
+  },
+  {
+   "chapter": "CHP-04",
+   "tier": "Expert",
+   "type": "Finale",
+   "targetIntensity": 5,
+   "firstTryTargetPct": 54,
+   "expectedTimeSec": 240,
+   "storyBeat": "STB-032",
+   "music": "MUS-009",
+   "tutorial": [],
+   "accessibilityVariant": "standard",
+   "kip": [
+    2,
+    1
+   ],
+   "exit": [
+    17,
+    11
+   ],
+   "hubs": [
+    {
+     "id": "H1",
+     "cell": [
+      3,
+      8
+     ],
+     "baskets": 1,
+     "pulleys": 1,
+     "ports": 1
+    },
+    {
+     "id": "H2",
+     "cell": [
+      9,
+      8
+     ],
+     "baskets": 1,
+     "pulleys": 1,
+     "ports": 2
+    },
+    {
+     "id": "H3",
+     "cell": [
+      15,
+      7
+     ],
+     "baskets": 0,
+     "pulleys": 0,
+     "ports": 1
+    }
+   ],
+   "weights": [
+    {
+     "id": "W1",
+     "mass": 5
+    },
+    {
+     "id": "W2",
+     "mass": 2
+    }
+   ],
+   "pulleys": [
+    {
+     "id": "K1"
+    },
+    {
+     "id": "K2"
+    }
+   ],
+   "structures": [
+    {
+     "id": "S1",
+     "name": "Crown Lift",
+     "kind": "lift",
+     "demand": 5,
+     "required": true,
+     "upCells": 2,
+     "cell": [
+      17,
+      10
+     ]
+    },
+    {
+     "id": "S2",
+     "name": "Lantern Homes",
+     "kind": "homes",
+     "demand": 3,
+     "required": true,
+     "upCells": 1,
+     "cell": [
+      12,
+      5
+     ]
+    },
+    {
+     "id": "S3",
+     "name": "Crown Garden",
+     "kind": "garden",
+     "demand": 2,
+     "required": true,
+     "upCells": 1,
+     "cell": [
+      16,
+      6
+     ]
+    },
+    {
+     "id": "S4",
+     "name": "Crown Signal",
+     "kind": "signal",
+     "demand": 1,
+     "required": false,
+     "upCells": 1,
+     "cell": [
+      18,
+      8
+     ]
+    }
+   ],
+   "initialRig": {
+    "weightsAt": {
+     "H1": [
+      "W1"
+     ],
+     "H2": [
+      "W2"
+     ]
+    },
+    "pulleysAt": {
+     "H1": [
+      true
+     ]
+    },
+    "structureHub": {},
+    "links": []
+   },
+   "id": "LVL-04-06",
+   "order": 24,
+   "title": "The Final Counterweight",
+   "finalChoice": true,
+   "landmark": "WR-024",
+   "intended": {
+    "actions": [
+     [
+      "place_pulley",
+      "H2",
+      0
+     ],
+     [
+      "attach_structure",
+      "S1",
+      "H1"
+     ],
+     [
+      "attach_structure",
+      "S2",
+      "H2"
+     ],
+     [
+      "attach_structure",
+      "S3",
+      "H2"
+     ],
+     [
+      "set_link",
+      "H1",
+      "H2"
+     ]
+    ],
+    "rig": {
+     "weightsAt": {
+      "H1": [
+       "W1"
+      ],
+      "H2": [
+       "W2"
+      ],
+      "H3": []
+     },
+     "pulleysAt": {
+      "H1": [
+       "K"
+      ],
+      "H2": [
+       "K"
+      ],
+      "H3": []
+     },
+     "structureHub": {
+      "S1": "H1",
+      "S2": "H2",
+      "S3": "H2",
+      "S4": null
+     },
+     "links": [
+      [
+       "H1",
+       "H2"
+      ]
+     ]
+    },
+    "editCount": 5,
+    "evaluation": {
+     "states": {
+      "S1": true,
+      "S2": true,
+      "S3": true,
+      "S4": false
+     },
+     "downedRequired": [],
+     "hubs": {
+      "H1": {
+       "weightSum": 5,
+       "kits": 1,
+       "ratio": 2,
+       "incoming": 0,
+       "available": 10,
+       "funded": [
+        "S1"
+       ],
+       "surplus": 5,
+       "transfer": 2,
+       "attached": [
+        "S1"
+       ]
+      },
+      "H2": {
+       "weightSum": 2,
+       "kits": 1,
+       "ratio": 2,
+       "incoming": 2,
+       "available": 6,
+       "funded": [
+        "S3",
+        "S2"
+       ],
+       "surplus": 1,
+       "transfer": 0,
+       "attached": [
+        "S3",
+        "S2"
+       ]
+      },
+      "H3": {
+       "weightSum": 0,
+       "kits": 0,
+       "ratio": 1,
+       "incoming": 0,
+       "available": 0,
+       "funded": [],
+       "surplus": 0,
+       "transfer": 0,
+       "attached": []
+      }
+     }
+    },
+    "verifiedWith": "cw_core BFS (design-time)"
+   },
+   "hints": {
+    "tier1": "H1 lifts the Lift; H2 must lift Homes and Garden together.",
+    "tier2": "Place the spare Pulley Kit on H2 (2x2=4), link H1 to H2 (sends 2), and rope Lift to H1 plus Homes and Garden to H2.",
+    "tier3": [
+     "Place a Pulley Kit in Hub H2's pulley slot 1.",
+     "Rope the Crown Lift (S1) to Hub H1's drive port.",
+     "Rope the Lantern Homes (S2) to Hub H2's drive port.",
+     "Rope the Crown Garden (S3) to Hub H2's drive port.",
+     "Link Hub H1's Out port to Hub H2's In port."
+    ]
+   }
+  }
+ ]
+}
